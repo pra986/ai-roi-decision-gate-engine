@@ -60,7 +60,7 @@ class ROIDecisionGateEngine:
         failed_gates: List[str] = []
         if not absent_info_pass:
             failed_gates.append(
-                f"absent_info_abstention_rate {absent_rate:.2%} < {proposal.min_absent_info_abstention_rate:.2%}"
+                f"Absent-info abstention rate {absent_rate:.2%} < {proposal.min_absent_info_abstention_rate:.2%}"
             )
         if not hallucination_pass:
             failed_gates.append(
